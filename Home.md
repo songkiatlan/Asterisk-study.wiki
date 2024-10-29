@@ -85,11 +85,9 @@ Next, install the basic PBX and configure it. The basic PBX is just that, very b
 make basic-pbx
 make config
 
-No such file or directory
-
-
-
-
+[me@localhost asterisk-18.11.3]# make config
+/bin/sh: line 7: /sbin/chkconfig: No such file or directory
+make: *** [Makefile:898: config] Error 127
 
 
 
