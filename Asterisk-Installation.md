@@ -13,8 +13,7 @@ dnf install epel-release
 dnf config-manager --set-enabled crb
 dnf group install “Development Tools”
 
-wget http://downloads.asterisk.org/pub/telephony/asterisk/asterisk-20-current.tar.gz
-
+wget http://downloads.asterisk.org/pub/telephony/asterisk/asterisk-20-current.tar.gz<br/>
 tar xvfz asterisk-20-current.tar.gz
 cd asterisk-20.4.0/
 
@@ -26,11 +25,11 @@ contrib/scripts/install_prereq install
 
 make menuselect ### (optional)
 
-make
-make install
-make samples
-make basic-pbx
-make config
+make<br/>
+make install<br/>
+make samples<br/>
+make basic-pbx<br/>
+make config<br/>
 
 ldconfig
 reboot
