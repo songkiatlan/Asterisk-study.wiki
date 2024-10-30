@@ -1,4 +1,4 @@
-# Install Asterisk 22 on Rocky Linux 9.4
+# Install Asterisk 22.0.0 on Rocky Linux 9.4
 
 sudo -s<br/>
 
