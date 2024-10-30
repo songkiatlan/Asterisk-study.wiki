@@ -6,29 +6,37 @@ sudo -s
 vi /etc/selinux/config
 selinux=disabled
 
-systemctl stop firewalld && systemctl disable firewalld
+systemctl stop firewalld
+systemctl disable firewalld
+
 dnf install epel-release
 dnf config-manager --set-enabled crb
 dnf group install “Development Tools”
 
-wget http://downloads.asterisk.org/pub/telephony/asterisk/asterisk-20-current.tar.gz 49
+wget http://downloads.asterisk.org/pub/telephony/asterisk/asterisk-20-current.tar.gz
 tar xvfz asterisk-20-current.tar.gz
 cd asterisk-20.4.0/
 
 dnf install -y initscripts svn chkconfig
 ./contrib/scripts/get_mp3_source.sh
 contrib/scripts/install_prereq install
+
 ./configure --libdir=/usr/lib64 --with-jansson-bundled
 
+
 make menuselect
+
 make
 make install
 make samples
 make basic-pbx
 make config
+
 ldconfig
 reboot
-asterisk -r
+
+asterisk -rvvv
+
 
 # How to install Asterisk on Rocky Linux 9.2
 https://www.linuxhelp.com/how-to-install-asterisk-on-rocky-linux-9-2#!#google_vignette
