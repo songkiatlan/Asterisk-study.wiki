@@ -8,9 +8,9 @@ selinux=disabled<br/>
 systemctl stop firewalld<br/>
 systemctl disable firewalld<br/>
 
-dnf install epel-release
-dnf config-manager --set-enabled crb
-dnf group install “Development Tools”
+dnf install epel-release<br/>
+dnf config-manager --set-enabled crb<br/>
+dnf group install “Development Tools”<br/>
 
 wget http://downloads.asterisk.org/pub/telephony/asterisk/asterisk-22-current.tar.gz<br/>
 tar xvfz asterisk-22-current.tar.gz
