@@ -24,8 +24,7 @@ contrib/scripts/install_prereq install
 
 ./configure --libdir=/usr/lib64 --with-jansson-bundled
 
-### (optional)
-make menuselect
+make menuselect ### (optional)
 
 make
 make install
