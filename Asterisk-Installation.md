@@ -14,6 +14,7 @@ dnf config-manager --set-enabled crb
 dnf group install “Development Tools”
 
 wget http://downloads.asterisk.org/pub/telephony/asterisk/asterisk-20-current.tar.gz
+
 tar xvfz asterisk-20-current.tar.gz
 cd asterisk-20.4.0/
 
@@ -23,7 +24,7 @@ contrib/scripts/install_prereq install
 
 ./configure --libdir=/usr/lib64 --with-jansson-bundled
 
-
+### (optional)
 make menuselect
 
 make
