@@ -14,7 +14,7 @@ dnf group install “Development Tools”<br/>
 
 wget http://downloads.asterisk.org/pub/telephony/asterisk/asterisk-22-current.tar.gz<br/>
 tar xvfz asterisk-22-current.tar.gz
-cd asterisk-20.4.0/
+cd asterisk-22.0.0/
 
 dnf install -y initscripts chkconfig<br/>
 ./contrib/scripts/get_mp3_source.sh<br/>
