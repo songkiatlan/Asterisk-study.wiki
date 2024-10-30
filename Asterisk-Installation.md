@@ -17,11 +17,11 @@ wget http://downloads.asterisk.org/pub/telephony/asterisk/asterisk-20-current.ta
 tar xvfz asterisk-20-current.tar.gz
 cd asterisk-20.4.0/
 
-dnf install -y initscripts svn chkconfig
-./contrib/scripts/get_mp3_source.sh
-contrib/scripts/install_prereq install
+dnf install -y initscripts svn chkconfig<br/>
+./contrib/scripts/get_mp3_source.sh<br/>
+contrib/scripts/install_prereq install<br/>
 
-./configure --libdir=/usr/lib64 --with-jansson-bundled
+./configure --libdir=/usr/lib64 --with-jansson-bundled<br/>
 
 make menuselect ### (optional)
 
