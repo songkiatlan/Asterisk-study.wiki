@@ -17,7 +17,6 @@ tar xvfz asterisk-22-current.tar.gz<br/>
 cd asterisk-22.0.0/<br/>
 
 dnf install -y initscripts chkconfig<br/>
-./contrib/scripts/get_mp3_source.sh<br/>
 contrib/scripts/install_prereq install<br/>
 
 ./configure --libdir=/usr/lib64 --with-jansson-bundled<br/>
