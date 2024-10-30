@@ -13,8 +13,8 @@ dnf config-manager --set-enabled crb<br/>
 dnf group install “Development Tools”<br/>
 
 wget http://downloads.asterisk.org/pub/telephony/asterisk/asterisk-22-current.tar.gz<br/>
-tar xvfz asterisk-22-current.tar.gz
-cd asterisk-22.0.0/
+tar xvfz asterisk-22-current.tar.gz<br/>
+cd asterisk-22.0.0/<br/>
 
 dnf install -y initscripts chkconfig<br/>
 ./contrib/scripts/get_mp3_source.sh<br/>
@@ -30,10 +30,10 @@ make samples<br/>
 make basic-pbx<br/>
 make config<br/>
 
-ldconfig
-reboot
+ldconfig<br/>
+reboot<br/>
 
-asterisk -rvvv
+asterisk -rvvv<br/>
 
 # Install Asterisk 20.4.0 on Rocky Linux 9.2
 https://community.asterisk.org/t/install-asterisk-20-4-0-on-rocky-linux-9-2/98325/2
